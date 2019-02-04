@@ -14,7 +14,7 @@ Edit the crontab as follows `crontab -e` and then add the following line
 This ensures that pyldn is started whenever the machine is rebooted and also simply redirects std output to the `pyldn.cronjob.out`
 
 # Add entry to HTTPD virtual host
-Open `/etc/httpd/conf.d` and add the following four line entry within the `<VirtualHost *:80>` XML block
+Open `/etc/httpd/conf.d/orr.conf` and add the following four line entry within the `<VirtualHost *:80>` XML block
 ```
 <VirtualHost *:80>
 
